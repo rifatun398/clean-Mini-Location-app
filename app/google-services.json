@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "795265681086",
+    "project_id": "mini-location-app-f75f6",
+    "storage_bucket": "mini-location-app-f75f6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:795265681086:android:aa79f90489feb78cd5c0ef",
+        "android_client_info": {
+          "package_name": "com.example.mini_location_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDDef-keF_yL4W1x3ys0V1xDF-wUCUjsPk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
